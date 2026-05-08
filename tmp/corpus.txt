@@ -1,0 +1,1 @@
+dynamic neurons evolve over time. dynamic operators replace static depth.

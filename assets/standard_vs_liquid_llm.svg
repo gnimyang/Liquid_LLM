@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="980" viewBox="0 0 1800 980">
+<defs>
+  <style>
+    .title { font: 700 34px Arial, sans-serif; fill: #111827; }
+    .subtitle { font: 700 24px Arial, sans-serif; fill: #1f2937; }
+    .label { font: 600 18px Arial, sans-serif; fill: #111827; }
+    .small { font: 500 15px Arial, sans-serif; fill: #1f2937; }
+    .box { stroke: #475569; stroke-width: 2.2; fill: white; }
+    .outer { stroke: #94a3b8; stroke-width: 2.5; fill: white; }
+    .arrow { stroke: #475569; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    .dashed { stroke-dasharray: 10 8; }
+  </style>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+  </marker>
+</defs>
+<rect width="1800" height="980" fill="#f8fafc"/>
+<text x="900.0" y="54" text-anchor="middle" class="title">Standard Deep Transformer LLM vs One-Layer Dynamic Liquid LLM</text>
+
+<rect x="40" y="90" width="820" height="840" rx="22" ry="22" class="outer" fill="#ffffff"/>
+<text x="450" y="128" text-anchor="middle" class="subtitle">Standard Deep Decoder-Only Transformer</text>
+
+<rect x="90" y="170" width="220" height="64" rx="14" ry="14" class="box" fill="#dbeafe"/>
+<text x="200.0" y="202.0" text-anchor="middle" class="label">Input Tokens</text>
+<rect x="90" y="280" width="190" height="68" rx="14" ry="14" class="box" fill="#dbeafe"/>
+<text x="185.0" y="314.0" text-anchor="middle" class="small">Token Embedding</text>
+<rect x="320" y="280" width="190" height="68" rx="14" ry="14" class="box" fill="#dbeafe"/>
+<text x="415.0" y="314.0" text-anchor="middle" class="small">Positional Encoding</text>
+<rect x="205" y="390" width="190" height="50" rx="14" ry="14" class="box" fill="#e5e7eb"/>
+<text x="300.0" y="415.0" text-anchor="middle" class="small">Add</text>
+
+<rect x="70" y="480" width="280" height="390" rx="18" ry="18" class="outer" fill="#f8fafc"/>
+<text x="210.0" y="514" text-anchor="middle" class="label">Decoder Block 1</text>
+<rect x="98" y="532" width="224" height="50" rx="14" ry="14" class="box" fill="#e5e7eb"/>
+<text x="210.0" y="557.0" text-anchor="middle" class="small">Add &amp; Norm</text>
+<rect x="98" y="598" width="224" height="82" rx="14" ry="14" class="box" fill="#fde68a"/>
+<text x="210.0" y="626.0" text-anchor="middle" class="small">Masked Multi-Head</text>
+<text x="210.0" y="652.0" text-anchor="middle" class="small">Attention</text>
+<rect x="98" y="696" width="224" height="50" rx="14" ry="14" class="box" fill="#e5e7eb"/>
+<text x="210.0" y="721.0" text-anchor="middle" class="small">Add &amp; Norm</text>
+<rect x="98" y="762" width="224" height="82" rx="14" ry="14" class="box" fill="#fecaca"/>
+<text x="210.0" y="790.0" text-anchor="middle" class="small">Feed-Forward</text>
+<text x="210.0" y="816.0" text-anchor="middle" class="small">Network</text>
+<rect x="390" y="585" width="120" height="140" rx="14" ry="14" class="box" fill="#f1f5f9"/>
+<text x="450.0" y="655.0" text-anchor="middle" class="label">...</text>
+<rect x="550" y="480" width="250" height="390" rx="18" ry="18" class="outer" fill="#f8fafc"/>
+<text x="675.0" y="514" text-anchor="middle" class="label">Decoder Block N</text>
+<rect x="578" y="532" width="194" height="50" rx="14" ry="14" class="box" fill="#e5e7eb"/>
+<text x="675.0" y="557.0" text-anchor="middle" class="small">Add &amp; Norm</text>
+<rect x="578" y="598" width="194" height="82" rx="14" ry="14" class="box" fill="#fde68a"/>
+<text x="675.0" y="626.0" text-anchor="middle" class="small">Masked Multi-Head</text>
+<text x="675.0" y="652.0" text-anchor="middle" class="small">Attention</text>
+<rect x="578" y="696" width="194" height="50" rx="14" ry="14" class="box" fill="#e5e7eb"/>
+<text x="675.0" y="721.0" text-anchor="middle" class="small">Add &amp; Norm</text>
+<rect x="578" y="762" width="194" height="82" rx="14" ry="14" class="box" fill="#fecaca"/>
+<text x="675.0" y="790.0" text-anchor="middle" class="small">Feed-Forward</text>
+<text x="675.0" y="816.0" text-anchor="middle" class="small">Network</text>
+<rect x="120" y="895" width="160" height="56" rx="14" ry="14" class="box" fill="#dcfce7"/>
+<text x="200.0" y="923.0" text-anchor="middle" class="label">LM Head</text>
+<rect x="470" y="895" width="280" height="56" rx="14" ry="14" class="box" fill="#dcfce7"/>
+<text x="610.0" y="923.0" text-anchor="middle" class="label">Next-Token Output</text>
+
+<line x1="200" y1="234" x2="200" y2="280" class="arrow"/>
+<polyline points="200,348 200,370 250,370 250,390" class="arrow"/>
+<polyline points="415,348 415,370 350,370 350,390" class="arrow"/>
+<line x1="300" y1="440" x2="300" y2="480" class="arrow"/>
+<line x1="350" y1="655" x2="390" y2="655" class="arrow"/>
+<line x1="510" y1="655" x2="550" y2="655" class="arrow"/>
+<line x1="690" y1="870" x2="690" y2="895" class="arrow"/>
+<line x1="280" y1="923" x2="470" y2="923" class="arrow"/>
+
+<rect x="900" y="90" width="860" height="840" rx="22" ry="22" class="outer" fill="#ffffff"/>
+<text x="1330" y="128" text-anchor="middle" class="subtitle">Our One-Layer Dynamic Liquid LLM</text>
+
+<rect x="950" y="170" width="220" height="64" rx="14" ry="14" class="box" fill="#dbeafe"/>
+<text x="1060.0" y="202.0" text-anchor="middle" class="label">Input Tokens</text>
+<rect x="950" y="280" width="190" height="68" rx="14" ry="14" class="box" fill="#dbeafe"/>
+<text x="1045.0" y="314.0" text-anchor="middle" class="small">Token Embedding</text>
+<rect x="1180" y="280" width="190" height="68" rx="14" ry="14" class="box" fill="#dbeafe"/>
+<text x="1275.0" y="314.0" text-anchor="middle" class="small">Positional Encoding</text>
+<rect x="1065" y="390" width="190" height="50" rx="14" ry="14" class="box" fill="#e5e7eb"/>
+<text x="1160.0" y="415.0" text-anchor="middle" class="small">Add</text>
+
+<rect x="940" y="480" width="350" height="390" rx="18" ry="18" class="outer" fill="#f8fafc"/>
+<text x="1115.0" y="514" text-anchor="middle" class="label">One Dynamic Liquid Block</text>
+<rect x="968" y="532" width="294" height="50" rx="14" ry="14" class="box" fill="#e5e7eb"/>
+<text x="1115.0" y="557.0" text-anchor="middle" class="small">Add &amp; Norm</text>
+<rect x="968" y="598" width="294" height="82" rx="14" ry="14" class="box" fill="#fde68a"/>
+<text x="1115.0" y="626.0" text-anchor="middle" class="small">Masked Multi-Head Attention</text>
+<text x="1115.0" y="652.0" text-anchor="middle" class="small">Q / K / V / O = Liquid CfC</text>
+<rect x="968" y="696" width="294" height="50" rx="14" ry="14" class="box" fill="#ede9fe"/>
+<text x="1115.0" y="721.0" text-anchor="middle" class="small">Gated Add &amp; Norm</text>
+<rect x="968" y="762" width="294" height="82" rx="14" ry="14" class="box" fill="#fecaca"/>
+<text x="1115.0" y="790.0" text-anchor="middle" class="small">Feed-Forward Network</text>
+<text x="1115.0" y="816.0" text-anchor="middle" class="small">Liquid Linear - GELU - Liquid Linear</text>
+<rect x="1380" y="560" width="300" height="110" rx="14" ry="14" class="box" fill="#ede9fe"/>
+<text x="1530.0" y="589.0" text-anchor="middle" class="label">Temporal Refinement</text>
+<text x="1530.0" y="615.0" text-anchor="middle" class="small">Reuse the same block</text>
+<text x="1530.0" y="641.0" text-anchor="middle" class="small">for N refinement steps</text>
+<rect x="1310" y="895" width="160" height="56" rx="14" ry="14" class="box" fill="#dcfce7"/>
+<text x="1390.0" y="923.0" text-anchor="middle" class="label">LM Head</text>
+<rect x="1490" y="895" width="220" height="56" rx="14" ry="14" class="box" fill="#dcfce7"/>
+<text x="1600.0" y="923.0" text-anchor="middle" class="label">Next-Token Output</text>
+
+<line x1="1060" y1="234" x2="1060" y2="280" class="arrow"/>
+<polyline points="1060,348 1060,370 1110,370 1110,390" class="arrow"/>
+<polyline points="1275,348 1275,370 1210,370 1210,390" class="arrow"/>
+<line x1="1160" y1="440" x2="1160" y2="480" class="arrow"/>
+<line x1="1470" y1="923" x2="1490" y2="923" class="arrow"/>
+<polyline points="1260,806 1330,806 1330,505 1180,505" class="arrow dashed"/>
+<text x="1325" y="495" text-anchor="middle" class="small">repeat</text>
+
+<text x="900.0" y="958" text-anchor="middle" class="small">Left: depth is created by stacking Decoder Block 1 ... Decoder Block N. Right: one block is reused, while attention and FFN projections evolve through temporal refinement.</text>
+</svg>

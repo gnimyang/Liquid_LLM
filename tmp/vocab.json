@@ -1,0 +1,35 @@
+{
+  "mode": "word",
+  "stoi": {
+    "<pad>": 0,
+    "<bos>": 1,
+    "<eos>": 2,
+    "<unk>": 3,
+    ".": 4,
+    "depth": 5,
+    "dynamic": 6,
+    "evolve": 7,
+    "neurons": 8,
+    "operators": 9,
+    "over": 10,
+    "replace": 11,
+    "static": 12,
+    "time": 13
+  },
+  "itos": [
+    "<pad>",
+    "<bos>",
+    "<eos>",
+    "<unk>",
+    ".",
+    "depth",
+    "dynamic",
+    "evolve",
+    "neurons",
+    "operators",
+    "over",
+    "replace",
+    "static",
+    "time"
+  ]
+}

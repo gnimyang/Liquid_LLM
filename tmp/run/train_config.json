@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "device": "auto",
+  "tokenizer_type": "word",
+  "block_size": 8,
+  "batch_size": 2,
+  "eval_batch_size": 2,
+  "max_steps": 2,
+  "eval_interval": 1,
+  "log_interval": 1,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "warmup_steps": 100,
+  "train_split": 0.9,
+  "d_model": 64,
+  "num_heads": 4,
+  "num_blocks": 2,
+  "refinement_steps": 4,
+  "ffn_hidden": 128,
+  "dropout": 0.1
+}

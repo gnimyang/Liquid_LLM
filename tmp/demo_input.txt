@@ -1,0 +1,1 @@
+dynamic neurons evolve over time. static depth can be replaced by temporal evolution. liquid operators update their internal states during computation.

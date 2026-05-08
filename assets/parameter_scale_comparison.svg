@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <style>
+      .title { font: 700 34px Arial, sans-serif; fill: #111827; }
+      .label { font: 600 22px Arial, sans-serif; fill: #111827; }
+      .small { font: 500 16px Arial, sans-serif; fill: #374151; }
+      .bartext { font: 700 20px Arial, sans-serif; fill: #111827; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="#f8fafc"/>
+  <text x="800" y="60" text-anchor="middle" class="title">Large-Model Parameter Scale Contrast</text>
+  <text x="800" y="95" text-anchor="middle" class="small">Comparing one-layer dynamic liquid LLM to Qwen-family large-model scales</text>
+
+  <line x1="220" y1="760" x2="1460" y2="760" stroke="#94a3b8" stroke-width="3"/>
+
+  <text x="220" y="170" class="label">Our qwen-like one-layer liquid LLM</text>
+  <rect x="220" y="200" width="120" height="85" fill="#8b5cf6" rx="14"/>
+  <text x="360" y="238" class="bartext">2.80B params</text>
+  <text x="360" y="268" class="small">about 5.21 GiB FP16</text>
+
+  <text x="220" y="350" class="label">Qwen3-235B-A22B active scale</text>
+  <rect x="220" y="380" width="944" height="85" fill="#f59e0b" rx="14"/>
+  <text x="1184" y="418" class="bartext">22B active params</text>
+  <text x="1184" y="448" class="small">about 7.9x larger than ours</text>
+
+  <text x="220" y="530" class="label">Qwen2.5-72B dense scale</text>
+  <rect x="220" y="560" width="1080" height="85" fill="#22c55e" rx="14"/>
+  <text x="1320" y="598" class="bartext">72B params</text>
+  <text x="1320" y="628" class="small">about 25.7x larger than ours</text>
+
+  <text x="220" y="710" class="label">Qwen3-235B-A22B total scale</text>
+  <rect x="220" y="740" width="1240" height="85" fill="#ef4444" rx="14"/>
+  <text x="1480" y="778" text-anchor="end" class="bartext">235B total params</text>
+  <text x="1480" y="808" text-anchor="end" class="small">about 84x larger than ours</text>
+
+  <text x="220" y="860" class="small">Interpretation: a liquid block is heavier than one standard block, but a one-layer dynamic LLM can still be far smaller than real frontier-scale dense or MoE LLMs.</text>
+</svg>
